@@ -1,0 +1,29 @@
+{
+	"name": "web",
+	"version": "0.0.0",
+	"private": true,
+	"scripts": {
+		"build": "next build",
+		"dev": "next dev",
+		"start": "next start",
+		"typecheck": "tsc --noEmit"
+	},
+	"dependencies": {
+		"@repo/auth": "workspace:*",
+		"@repo/db": "workspace:*",
+		"@repo/logger": "workspace:*",
+		"@repo/ui": "workspace:*",
+		"better-auth": "1.4.19",
+		"next": "15.5.12",
+		"react": "19.2.4",
+		"react-dom": "19.2.4"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "1.9.4",
+		"@repo/typescript-config": "workspace:*",
+		"@types/node": "22.19.11",
+		"@types/react": "19.2.14",
+		"@types/react-dom": "19.2.3",
+		"typescript": "5.9.3"
+	}
+}
